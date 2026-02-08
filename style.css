@@ -1,0 +1,15 @@
+header > * {
+  display: flex;
+}
+ul{
+  justify-content: space-around;
+}
+aside > * {
+  display: flex;
+}
+article > * {
+  display: flex;
+}
+footer > * {
+  display: flex;
+}
